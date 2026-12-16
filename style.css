@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #202531;
+  color: #e0e4ec;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.navbar {
+  background-color: #191d26;
+  padding: 15px 0;
+  border-bottom: 1px solid #2f3749;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.logo img {
+  height: 36px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #cfd6e6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #478cbf;
+}
+
+.btn-download {
+  background-color: #478cbf;
+  color: #ffffff !important;
+  padding: 8px 18px;
+  border-radius: 6px;
+}
+
+.hero {
+  padding: 80px 0;
+  text-align: center;
+  background: linear-gradient(180deg, #252c3b 0%, #202531 100%);
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 0 auto 28px;
+  color: #b8c1d6;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 40px 0;
+}
+
+.card {
+  background-color: #2b3242;
+  border-radius: 8px;
+  padding: 24px;
+  border: 1px solid #384156;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* Rodapé */
+.footer {
+  background-color: #161922;
+  padding: 40px 0;
+  margin-top: 60px;
+  border-top: 1px solid #2f3749;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.footer a {
+  color: #9aa5be;
+  text-decoration: none;
+}
+
+.card p {
+  color: #b8c1d6;
+  margin-bottom: 16px;
+}
+
+section.container h2 {
+  color: #ffffff;
+  margin-top: 40px;
+}
